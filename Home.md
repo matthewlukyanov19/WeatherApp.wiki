@@ -1,0 +1,8 @@
+# Weather App Overview and User Guide
+The Weather App I created is a user-friendly application designed to provide real-time weather updates based on your current location or any city you choose to search. Upon launching the app, users are greeted with a login page where they can either sign up or log in to access the main features. The app leverages two-way data binding to ensure that any user input, such as entering a city name, is instantly reflected in the interface. After logging in, users can navigate to the home page, where they can view current weather conditions, including temperature, weather descriptions, and corresponding emojis for sunny, rainy, or cloudy conditions.
+
+The app utilizes the Ionic Native Geolocation plugin to fetch weather data for the user's current location. This data is retrieved in real-time by reading JSON data from an external weather API, ensuring accurate and up-to-date information. Additionally, the app supports seamless navigation between views using the NavController, allowing users to easily move between the login, signup, and home pages. User preferences and weather data are persistently stored using Angular's data storage, ensuring a consistent experience even after the app is closed and reopened. The app also uses Firebase for secure user authentication. When you first open the app, you'll be directed to a login page. If you don't have an account, use the signup option to create one. Your login details are stored securely in Firebase.
+Here is an image of this below : 
+
+![image](https://github.com/user-attachments/assets/63879a95-d68d-4d9d-80c5-5a07c285b5a3)
+
